@@ -11,3 +11,11 @@
 | 6. [Métricas de agrupamiento](/Clases/7%205Noviembre/notas.md)| --- |
 | 7. [Dimensionalidad](/Clases/8%209Noviembre/notas.md)| --- |
 | 8. [Aprendizaje no supervisado](/Clases/9%2010Noviembre/notas.md) | [Deber](./Deber/03-Agrupamiento-Jerarquico.ipynb) |
+| 9. [Método del codo](/Clases/10%2016Noviembre/notas.md) | --- |
+| 10. [Aprendizaje Supervisado](/Clases/11%2023Noviembre/notas.md) | --- |
+| 11. [SVM](/Clases/12%2024Noviembre/notas.md) | [Deber](/Deber/06-SVM.ipynb) |
+| 12. [Redes Neuronales](/Clases/13%2026Noviembre/notas.md) | --- |
+| 13. [Perceptrón sigmoide y multiclase](/Clases/14%2030Noviembre/notas.md) | [Deber](/Deber/07_Perceptron.ipynb) |
+| 14. [Perceptrón multicapa](/Clases/15%201Diciembre/notas.md) | --- |
+| 15. [Entrenamiento de Redes Neuronales](/Clases/16%202Diciembre/notas.md)| --- |
+| 16. [Árboles de Decisión](/Clases/17%203Diciembre/arbolesDecisiones.md)| --- |
