@@ -19,3 +19,6 @@
 | 14. [Perceptrón multicapa](/Clases/15%201Diciembre/notas.md) | --- |
 | 15. [Entrenamiento de Redes Neuronales](/Clases/16%202Diciembre/notas.md)| --- |
 | 16. [Árboles de Decisión](/Clases/17%203Diciembre/arbolesDecisiones.md)| --- |
+
+
+- [Lista de contenido del Profesor](/Clases/17%203Diciembre/arbolesDecisiones.md)
