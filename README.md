@@ -21,4 +21,4 @@
 | 16. [Árboles de Decisión](/Clases/17%203Diciembre/arbolesDecisiones.md)| --- |
 
 
-- [Lista de contenido del Profesor](/Clases/17%203Diciembre/arbolesDecisiones.md)
+- [Lista de contenido del Profesor](https://andres-merino.github.io/AprendizajeAutomaticoInicial-05-N0105/)
